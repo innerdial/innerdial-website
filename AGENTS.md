@@ -19,7 +19,7 @@ Ship production-grade code: clear, focused, secure, and easy to review. Prefer s
 - `src/pages/admin/` — admin console screens under `/admin`
 - `src/pages/account/` — collector account screens under `/account`
 - `src/lib/components/` — shared UI
-- `src/lib/admin/` — console data access, one module per domain (`stats`, `users`, `news`, `tips`)
+- `src/lib/admin/` — console data access, one module per domain (`stats`, `users`, `news`, `tips`, `push`)
 - `src/lib/account/` — the account shell, profile writes and membership reads
 - `src/lib/auth/` — the session both surfaces share, and the `is_admin()` check
 - `src/lib/supabase/` — client and error phrasing

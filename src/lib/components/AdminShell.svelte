@@ -5,7 +5,7 @@
    *
    * Desktop-first, unlike the collector app — the console is operated at a desk.
    * Under 900px the nav collapses to a row above the content rather than
-   * disappearing behind a drawer, because it is six links.
+   * disappearing behind a drawer, because it is seven links.
    */
   import { Link, useLocation } from 'svelte-routing';
   import { appConfig } from '$lib/utils/config.js';
@@ -21,6 +21,7 @@
     { href: '/admin/users', label: 'Users', exact: false, icon: 'users' },
     { href: '/admin/news', label: 'News', exact: false, icon: 'news' },
     { href: '/admin/tips', label: 'Watchmaker tips', exact: false, icon: 'tips' },
+    { href: '/admin/notifications', label: 'Notifications', exact: false, icon: 'notifications' },
     { href: '/admin/licenses', label: 'Licenses', exact: false, icon: 'licenses' },
     { href: '/admin/support', label: 'Support', exact: false, icon: 'support' },
   ];
@@ -77,6 +78,9 @@
       <rect x="3.5" y="5" width="17" height="14" rx="2" />
       <path d="M7 9.5h5.5M7 13h5.5M7 16h3.5" />
       <path d="M16 9.5h1.5v4H16z" />
+    {:else if name === 'notifications'}
+      <path d="M6 10a6 6 0 0 1 12 0c0 4.5 2 6 2 6H4s2-1.5 2-6Z" />
+      <path d="M10 19.5a2.2 2.2 0 0 0 4 0" />
     {:else if name === 'licenses'}
       <rect x="4" y="3.5" width="16" height="17" rx="2" />
       <path d="M8 8h8M8 12h8M8 16h5" />

@@ -18,6 +18,7 @@
     users: () => import('./pages/admin/Users.svelte'),
     news: () => import('./pages/admin/News.svelte'),
     tips: () => import('./pages/admin/Tips.svelte'),
+    notifications: () => import('./pages/admin/Notifications.svelte'),
     licenses: () => import('./pages/admin/Licenses.svelte'),
     support: () => import('./pages/admin/Support.svelte'),
   };
@@ -58,6 +59,9 @@
   <Route path="/admin/users"><LazyPage load={admin.users} guard="admin" /></Route>
   <Route path="/admin/news"><LazyPage load={admin.news} guard="admin" /></Route>
   <Route path="/admin/tips"><LazyPage load={admin.tips} guard="admin" /></Route>
+  <Route path="/admin/notifications">
+    <LazyPage load={admin.notifications} guard="admin" />
+  </Route>
   <Route path="/admin/licenses"><LazyPage load={admin.licenses} guard="admin" /></Route>
   <Route path="/admin/support"><LazyPage load={admin.support} guard="admin" /></Route>
 </Router>
